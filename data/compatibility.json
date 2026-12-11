@@ -1,0 +1,1311 @@
+[
+  {
+    "compatibilityId": "compat-1",
+    "brandId": "guangsuyun",
+    "planId": "all-standard",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": "mihomo",
+    "protocolIds": [
+      "VLESS",
+      "Shadowsocks"
+    ],
+    "formatIds": [
+      "clash-yaml"
+    ],
+    "supportType": "third_party_subscription",
+    "sourceId": "src-gsy-vendor",
+    "evidenceId": null,
+    "verifiedAt": "2026-12-10",
+    "limitations": "原资料列出支持 Clash 第三方订阅；具体版本及分套餐细则需在面板核对",
+    "status": "vendor_supported"
+  },
+  {
+    "compatibilityId": "compat-2",
+    "brandId": "guangsuyun",
+    "planId": "all-standard",
+    "clientId": "clash-verge-rev",
+    "platformId": "macos",
+    "coreId": "mihomo",
+    "protocolIds": [
+      "VLESS",
+      "Shadowsocks"
+    ],
+    "formatIds": [
+      "clash-yaml"
+    ],
+    "supportType": "third_party_subscription",
+    "sourceId": "src-gsy-vendor",
+    "evidenceId": null,
+    "verifiedAt": "2026-12-10",
+    "limitations": "原资料列出支持 Clash 第三方订阅；macOS 需选对应芯片架构安装包",
+    "status": "vendor_supported"
+  },
+  {
+    "compatibilityId": "compat-3",
+    "brandId": "guangsuyun",
+    "planId": "all-standard",
+    "clientId": "shadowrocket",
+    "platformId": "ios",
+    "coreId": null,
+    "protocolIds": [
+      "VLESS",
+      "Shadowsocks"
+    ],
+    "formatIds": [
+      "node-uri"
+    ],
+    "supportType": "third_party_subscription",
+    "sourceId": "src-gsy-vendor",
+    "evidenceId": null,
+    "verifiedAt": "2026-12-10",
+    "limitations": "原资料列出支持 Shadowrocket 第三方订阅；App Store 付费软件需自备外区账号",
+    "status": "vendor_supported"
+  },
+  {
+    "compatibilityId": "compat-4",
+    "brandId": "guangsuyun",
+    "planId": "all-standard",
+    "clientId": "v2rayn",
+    "platformId": "windows",
+    "coreId": "xray",
+    "protocolIds": [
+      "VLESS",
+      "Shadowsocks"
+    ],
+    "formatIds": [
+      "node-uri"
+    ],
+    "supportType": "pending_check",
+    "sourceId": "src-gsy-vendor",
+    "evidenceId": null,
+    "verifiedAt": "2026-12-10",
+    "limitations": "资料明确提供 VLESS 节点与 Clash/Shadowrocket 订阅，v2rayN 订阅格式待核实",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-5",
+    "brandId": "guangsuyun",
+    "planId": "all-standard",
+    "clientId": "openclash",
+    "platformId": "openwrt",
+    "coreId": "mihomo",
+    "protocolIds": [
+      "VLESS",
+      "Shadowsocks"
+    ],
+    "formatIds": [
+      "clash-yaml"
+    ],
+    "supportType": "conditional",
+    "sourceId": "src-gsy-vendor",
+    "evidenceId": null,
+    "verifiedAt": "2026-12-10",
+    "limitations": "若 Clash 订阅为标准 Mihomo YAML，则需同时核对 OpenWrt 固件内核与路由器性能",
+    "status": "conditional"
+  },
+  {
+    "compatibilityId": "compat-6",
+    "brandId": "twilight",
+    "planId": "all",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": "mihomo",
+    "protocolIds": [],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-twilight",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "资料列Windows、macOS、iOS、Android、Linux及多设备在线；具体第三方订阅未确认",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-7",
+    "brandId": "twilight",
+    "planId": "all",
+    "clientId": "shadowrocket",
+    "platformId": "ios",
+    "coreId": null,
+    "protocolIds": [],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-twilight",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "资料列Windows、macOS、iOS、Android、Linux及多设备在线；具体第三方订阅未确认",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-8",
+    "brandId": "flycat",
+    "planId": "all",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": null,
+    "protocolIds": [],
+    "formatIds": [],
+    "supportType": "missing_field",
+    "sourceId": "src-v22-flycat",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "飞猫云原资料仅列出专属客户端，第三方订阅兼容字段缺失，保持未知（不等于不支持）",
+    "status": "unknown"
+  },
+  {
+    "compatibilityId": "compat-9",
+    "brandId": "flycat",
+    "planId": "all",
+    "clientId": "shadowrocket",
+    "platformId": "ios",
+    "coreId": null,
+    "protocolIds": [],
+    "formatIds": [],
+    "supportType": "missing_field",
+    "sourceId": "src-v22-flycat",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "飞猫云原资料仅列出专属客户端，第三方订阅兼容字段缺失，保持未知（不等于不支持）",
+    "status": "unknown"
+  },
+  {
+    "compatibilityId": "compat-10",
+    "brandId": "flycat",
+    "planId": "all",
+    "clientId": "v2rayn",
+    "platformId": "windows",
+    "coreId": null,
+    "protocolIds": [],
+    "formatIds": [],
+    "supportType": "missing_field",
+    "sourceId": "src-v22-flycat",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "飞猫云原资料仅列出专属客户端，第三方订阅兼容字段缺失，保持未知（不等于不支持）",
+    "status": "unknown"
+  },
+  {
+    "compatibilityId": "compat-11",
+    "brandId": "breezenet",
+    "planId": "all",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": "mihomo",
+    "protocolIds": [
+      "VLESS"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-breezenet",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "原清单未统一明确具体订阅客户端名单",
+    "status": "unknown"
+  },
+  {
+    "compatibilityId": "compat-12",
+    "brandId": "breezenet",
+    "planId": "all",
+    "clientId": "shadowrocket",
+    "platformId": "ios",
+    "coreId": null,
+    "protocolIds": [
+      "VLESS"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-breezenet",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "原清单未统一明确具体订阅客户端名单",
+    "status": "unknown"
+  },
+  {
+    "compatibilityId": "compat-13",
+    "brandId": "dalaoyun",
+    "planId": "all",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": "mihomo",
+    "protocolIds": [
+      "VLESS"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-dalaoyun",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "资料列自研客户端及第三方订阅，具体软件未列",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-14",
+    "brandId": "dalaoyun",
+    "planId": "all",
+    "clientId": "shadowrocket",
+    "platformId": "ios",
+    "coreId": null,
+    "protocolIds": [
+      "VLESS"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-dalaoyun",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "资料列自研客户端及第三方订阅，具体软件未列",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-15",
+    "brandId": "xingdaomeng",
+    "planId": "all",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": "mihomo",
+    "protocolIds": [],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-xingdaomeng",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "品牌资料称不限设备，实际同时在线及第三方订阅条件未明",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-16",
+    "brandId": "xingdaomeng",
+    "planId": "all",
+    "clientId": "shadowrocket",
+    "platformId": "ios",
+    "coreId": null,
+    "protocolIds": [],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-xingdaomeng",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "品牌资料称不限设备，实际同时在线及第三方订阅条件未明",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-17",
+    "brandId": "jilianyun",
+    "planId": "all",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": "mihomo",
+    "protocolIds": [],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-jilianyun",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "自研客户端与第三方客户端资料，具体软件未明确",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-18",
+    "brandId": "jilianyun",
+    "planId": "all",
+    "clientId": "shadowrocket",
+    "platformId": "ios",
+    "coreId": null,
+    "protocolIds": [],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-jilianyun",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "自研客户端与第三方客户端资料，具体软件未明确",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-19",
+    "brandId": "speedworld",
+    "planId": "all",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": "mihomo",
+    "protocolIds": [
+      "VLESS"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-speedworld",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "资料列自研客户端与第三方订阅，具体软件支持待核对",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-20",
+    "brandId": "speedworld",
+    "planId": "all",
+    "clientId": "shadowrocket",
+    "platformId": "ios",
+    "coreId": null,
+    "protocolIds": [
+      "VLESS"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-speedworld",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "资料列自研客户端与第三方订阅，具体软件支持待核对",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-21",
+    "brandId": "invisible",
+    "planId": "all",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": null,
+    "protocolIds": [],
+    "formatIds": [],
+    "supportType": "proprietary_vs_thirdparty",
+    "sourceId": "src-v22-invisible",
+    "evidenceId": null,
+    "verifiedAt": "2026-12-10",
+    "limitations": "隐形人资料标注自研专属客户端，通用第三方订阅支持条件待核实",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-22",
+    "brandId": "invisible",
+    "planId": "all",
+    "clientId": "shadowrocket",
+    "platformId": "ios",
+    "coreId": null,
+    "protocolIds": [],
+    "formatIds": [],
+    "supportType": "proprietary_vs_thirdparty",
+    "sourceId": "src-v22-invisible",
+    "evidenceId": null,
+    "verifiedAt": "2026-12-10",
+    "limitations": "未确认是否向第三方客户端开放通用订阅链接",
+    "status": "unknown"
+  },
+  {
+    "compatibilityId": "compat-23",
+    "brandId": "u1s1",
+    "planId": "all",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": "mihomo",
+    "protocolIds": [],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-u1s1",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "品牌称不限设备同时连接；具体客户端及协议未明确",
+    "status": "unknown"
+  },
+  {
+    "compatibilityId": "compat-24",
+    "brandId": "u1s1",
+    "planId": "all",
+    "clientId": "shadowrocket",
+    "platformId": "ios",
+    "coreId": null,
+    "protocolIds": [],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-u1s1",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "品牌称不限设备同时连接；具体客户端及协议未明确",
+    "status": "unknown"
+  },
+  {
+    "compatibilityId": "compat-25",
+    "brandId": "weitu",
+    "planId": "all",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": "mihomo",
+    "protocolIds": [
+      "Trojan"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-weitu",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "品牌称不限设备，具体客户端兼容名单未给出",
+    "status": "unknown"
+  },
+  {
+    "compatibilityId": "compat-26",
+    "brandId": "weitu",
+    "planId": "all",
+    "clientId": "shadowrocket",
+    "platformId": "ios",
+    "coreId": null,
+    "protocolIds": [
+      "Trojan"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-weitu",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "品牌称不限设备，具体客户端兼容名单未给出",
+    "status": "unknown"
+  },
+  {
+    "compatibilityId": "compat-27",
+    "brandId": "guangnianti",
+    "planId": "all",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": "mihomo",
+    "protocolIds": [
+      "VLESS"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-guangnianti",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "自研客户端与第三方订阅；具体兼容软件需核对",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-28",
+    "brandId": "guangnianti",
+    "planId": "all",
+    "clientId": "shadowrocket",
+    "platformId": "ios",
+    "coreId": null,
+    "protocolIds": [
+      "VLESS"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-guangnianti",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "自研客户端与第三方订阅；具体兼容软件需核对",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-29",
+    "brandId": "kuaili",
+    "planId": "kuaili-monthly",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": "mihomo",
+    "protocolIds": [
+      "VLESS"
+    ],
+    "formatIds": [
+      "clash-yaml"
+    ],
+    "supportType": "proprietary_only",
+    "sourceId": "src-v22-kuaili",
+    "evidenceId": null,
+    "verifiedAt": "2026-12-10",
+    "limitations": "原始资料明确：常规月付/周期套餐需使用自研客户端，Clash/Shadowrocket 仅限一次性订阅",
+    "status": "unsupported"
+  },
+  {
+    "compatibilityId": "compat-30",
+    "brandId": "kuaili",
+    "planId": "kuaili-onetime",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": "mihomo",
+    "protocolIds": [
+      "VLESS"
+    ],
+    "formatIds": [
+      "clash-yaml"
+    ],
+    "supportType": "conditional",
+    "sourceId": "src-v22-kuaili",
+    "evidenceId": null,
+    "verifiedAt": "2026-12-10",
+    "limitations": "仅限一次性套餐支持第三方订阅，且当前清单缺失一次性套餐具体价格表",
+    "status": "conditional"
+  },
+  {
+    "compatibilityId": "compat-31",
+    "brandId": "kuaili",
+    "planId": "kuaili-onetime",
+    "clientId": "shadowrocket",
+    "platformId": "ios",
+    "coreId": null,
+    "protocolIds": [
+      "VLESS"
+    ],
+    "formatIds": [
+      "node-uri"
+    ],
+    "supportType": "conditional",
+    "sourceId": "src-v22-kuaili",
+    "evidenceId": null,
+    "verifiedAt": "2026-12-10",
+    "limitations": "仅限一次性套餐支持 Shadowrocket 第三方订阅；常规月付不支持",
+    "status": "conditional"
+  },
+  {
+    "compatibilityId": "compat-32",
+    "brandId": "ermaoyun",
+    "planId": "all",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": "mihomo",
+    "protocolIds": [
+      "VLESS"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-ermaoyun",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "定制客户端；具体通用订阅范围未明确",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-33",
+    "brandId": "ermaoyun",
+    "planId": "all",
+    "clientId": "shadowrocket",
+    "platformId": "ios",
+    "coreId": null,
+    "protocolIds": [
+      "VLESS"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-ermaoyun",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "定制客户端；具体通用订阅范围未明确",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-34",
+    "brandId": "roxi",
+    "planId": "all",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": null,
+    "protocolIds": [],
+    "formatIds": [],
+    "supportType": "missing_field",
+    "sourceId": "src-v22-roxi",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "Roxi 原资料未给出具体客户端与协议字段，保持未知（不等于不支持）",
+    "status": "unknown"
+  },
+  {
+    "compatibilityId": "compat-35",
+    "brandId": "roxi",
+    "planId": "all",
+    "clientId": "shadowrocket",
+    "platformId": "ios",
+    "coreId": null,
+    "protocolIds": [],
+    "formatIds": [],
+    "supportType": "missing_field",
+    "sourceId": "src-v22-roxi",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "Roxi 原资料未给出具体客户端与协议字段，保持未知（不等于不支持）",
+    "status": "unknown"
+  },
+  {
+    "compatibilityId": "compat-36",
+    "brandId": "roxi",
+    "planId": "all",
+    "clientId": "v2rayn",
+    "platformId": "windows",
+    "coreId": null,
+    "protocolIds": [],
+    "formatIds": [],
+    "supportType": "missing_field",
+    "sourceId": "src-v22-roxi",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "Roxi 原资料未给出具体客户端与协议字段，保持未知（不等于不支持）",
+    "status": "unknown"
+  },
+  {
+    "compatibilityId": "compat-37",
+    "brandId": "xiaoming-cloud",
+    "planId": "all",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": "mihomo",
+    "protocolIds": [
+      "VLESS"
+    ],
+    "formatIds": [
+      "clash-yaml"
+    ],
+    "supportType": "third_party_subscription",
+    "sourceId": "src-v22-xiaoming-cloud",
+    "evidenceId": null,
+    "verifiedAt": "2026-12-10",
+    "limitations": "资料列Clash、Shadowrocket第三方订阅",
+    "status": "vendor_supported"
+  },
+  {
+    "compatibilityId": "compat-38",
+    "brandId": "xiaoming-cloud",
+    "planId": "all",
+    "clientId": "shadowrocket",
+    "platformId": "ios",
+    "coreId": null,
+    "protocolIds": [
+      "VLESS"
+    ],
+    "formatIds": [
+      "node-uri"
+    ],
+    "supportType": "third_party_subscription",
+    "sourceId": "src-v22-xiaoming-cloud",
+    "evidenceId": null,
+    "verifiedAt": "2026-12-10",
+    "limitations": "资料列Clash、Shadowrocket第三方订阅",
+    "status": "vendor_supported"
+  },
+  {
+    "compatibilityId": "compat-39",
+    "brandId": "worryfree",
+    "planId": "all",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": "mihomo",
+    "protocolIds": [],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-worryfree",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "详细正文为专属客户端；旧汇总第三方订阅说法不同",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-40",
+    "brandId": "worryfree",
+    "planId": "all",
+    "clientId": "shadowrocket",
+    "platformId": "ios",
+    "coreId": null,
+    "protocolIds": [],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-worryfree",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "详细正文为专属客户端；旧汇总第三方订阅说法不同",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-41",
+    "brandId": "firefly",
+    "planId": "all",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": "mihomo",
+    "protocolIds": [
+      "VLESS"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-firefly",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "正文注明专属客户端且无订阅；其他宣传称不限客户端，需核对",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-42",
+    "brandId": "firefly",
+    "planId": "all",
+    "clientId": "shadowrocket",
+    "platformId": "ios",
+    "coreId": null,
+    "protocolIds": [
+      "VLESS"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-firefly",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "正文注明专属客户端且无订阅；其他宣传称不限客户端，需核对",
+    "status": "unknown"
+  },
+  {
+    "compatibilityId": "compat-43",
+    "brandId": "yuzoucloud",
+    "planId": "all",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": "mihomo",
+    "protocolIds": [
+      "VLESS"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-yuzoucloud",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "历史档案，当前兼容性未知",
+    "status": "unknown"
+  },
+  {
+    "compatibilityId": "compat-44",
+    "brandId": "yuzoucloud",
+    "planId": "all",
+    "clientId": "shadowrocket",
+    "platformId": "ios",
+    "coreId": null,
+    "protocolIds": [
+      "VLESS"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-yuzoucloud",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "历史档案，当前兼容性未知",
+    "status": "unknown"
+  },
+  {
+    "compatibilityId": "compat-45",
+    "brandId": "civetnet",
+    "planId": "all",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": "mihomo",
+    "protocolIds": [],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-civetnet",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "专属客户端登录，不提供订阅链接",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-46",
+    "brandId": "civetnet",
+    "planId": "all",
+    "clientId": "shadowrocket",
+    "platformId": "ios",
+    "coreId": null,
+    "protocolIds": [],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-civetnet",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "专属客户端登录，不提供订阅链接",
+    "status": "unknown"
+  },
+  {
+    "compatibilityId": "compat-47",
+    "brandId": "yifanyun",
+    "planId": "all",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": "mihomo",
+    "protocolIds": [
+      "VLESS",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-yifanyun",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "具体订阅格式及客户端清单未给出；品牌称不限设备",
+    "status": "unknown"
+  },
+  {
+    "compatibilityId": "compat-48",
+    "brandId": "yifanyun",
+    "planId": "all",
+    "clientId": "shadowrocket",
+    "platformId": "ios",
+    "coreId": null,
+    "protocolIds": [
+      "VLESS",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-yifanyun",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "具体订阅格式及客户端清单未给出；品牌称不限设备",
+    "status": "unknown"
+  },
+  {
+    "compatibilityId": "compat-49",
+    "brandId": "sogoyun",
+    "planId": "all",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": "mihomo",
+    "protocolIds": [
+      "VLESS"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-sogoyun",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "自研客户端，资料列四大系统及主流软路由；正文注明不提供订阅",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-50",
+    "brandId": "sogoyun",
+    "planId": "all",
+    "clientId": "shadowrocket",
+    "platformId": "ios",
+    "coreId": null,
+    "protocolIds": [
+      "VLESS"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-sogoyun",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "自研客户端，资料列四大系统及主流软路由；正文注明不提供订阅",
+    "status": "unknown"
+  },
+  {
+    "compatibilityId": "compat-51",
+    "brandId": "kexinyun",
+    "planId": "all",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": "mihomo",
+    "protocolIds": [
+      "VLESS"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-kexinyun",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "资料列第三方客户端支持，软件名单与自研情况未给",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-52",
+    "brandId": "kexinyun",
+    "planId": "all",
+    "clientId": "shadowrocket",
+    "platformId": "ios",
+    "coreId": null,
+    "protocolIds": [
+      "VLESS"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-kexinyun",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "资料列第三方客户端支持，软件名单与自研情况未给",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-53",
+    "brandId": "flashleap",
+    "planId": "all",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": "mihomo",
+    "protocolIds": [],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-flashleap",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "专属客户端登录，不提供订阅链接",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-54",
+    "brandId": "flashleap",
+    "planId": "all",
+    "clientId": "shadowrocket",
+    "platformId": "ios",
+    "coreId": null,
+    "protocolIds": [],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-flashleap",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "专属客户端登录，不提供订阅链接",
+    "status": "unknown"
+  },
+  {
+    "compatibilityId": "compat-55",
+    "brandId": "globalcloud",
+    "planId": "all",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": "mihomo",
+    "protocolIds": [
+      "Trojan",
+      "Shadowsocks"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-globalcloud",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "专属客户端，无订阅链接",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-56",
+    "brandId": "globalcloud",
+    "planId": "all",
+    "clientId": "shadowrocket",
+    "platformId": "ios",
+    "coreId": null,
+    "protocolIds": [
+      "Trojan",
+      "Shadowsocks"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-globalcloud",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "专属客户端，无订阅链接",
+    "status": "unknown"
+  },
+  {
+    "compatibilityId": "compat-57",
+    "brandId": "shandianshu",
+    "planId": "all",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": "mihomo",
+    "protocolIds": [
+      "VLESS"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-shandianshu",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "自研客户端与第三方订阅；具体软件未知",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-58",
+    "brandId": "shandianshu",
+    "planId": "all",
+    "clientId": "shadowrocket",
+    "platformId": "ios",
+    "coreId": null,
+    "protocolIds": [
+      "VLESS"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-shandianshu",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "自研客户端与第三方订阅；具体软件未知",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-59",
+    "brandId": "yunjiexian",
+    "planId": "all",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": "mihomo",
+    "protocolIds": [
+      "VLESS"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-yunjiexian",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "自研客户端及第三方订阅，具体软件未知",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-60",
+    "brandId": "yunjiexian",
+    "planId": "all",
+    "clientId": "shadowrocket",
+    "platformId": "ios",
+    "coreId": null,
+    "protocolIds": [
+      "VLESS"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-yunjiexian",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "自研客户端及第三方订阅，具体软件未知",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-61",
+    "brandId": "liulianyun",
+    "planId": "all",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": "mihomo",
+    "protocolIds": [],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-liulianyun",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "自研客户端及第三方订阅资料，具体软件未给",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-62",
+    "brandId": "liulianyun",
+    "planId": "all",
+    "clientId": "shadowrocket",
+    "platformId": "ios",
+    "coreId": null,
+    "protocolIds": [],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-liulianyun",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "自研客户端及第三方订阅资料，具体软件未给",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-63",
+    "brandId": "shenxing",
+    "planId": "all",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": "mihomo",
+    "protocolIds": [
+      "VLESS"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-shenxing",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "自研客户端与第三方订阅，具体软件未知",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-64",
+    "brandId": "shenxing",
+    "planId": "all",
+    "clientId": "shadowrocket",
+    "platformId": "ios",
+    "coreId": null,
+    "protocolIds": [
+      "VLESS"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-shenxing",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "自研客户端与第三方订阅，具体软件未知",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-65",
+    "brandId": "huanqiuti",
+    "planId": "all",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": "mihomo",
+    "protocolIds": [
+      "VLESS"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-huanqiuti",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "自研客户端及第三方订阅，具体软件未知",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-66",
+    "brandId": "huanqiuti",
+    "planId": "all",
+    "clientId": "shadowrocket",
+    "platformId": "ios",
+    "coreId": null,
+    "protocolIds": [
+      "VLESS"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-huanqiuti",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "自研客户端及第三方订阅，具体软件未知",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-67",
+    "brandId": "tiziyun",
+    "planId": "all",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": "mihomo",
+    "protocolIds": [
+      "VLESS"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-tiziyun",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "全平台自研客户端与通用订阅，具体软件格式仍待核对",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-68",
+    "brandId": "tiziyun",
+    "planId": "all",
+    "clientId": "shadowrocket",
+    "platformId": "ios",
+    "coreId": null,
+    "protocolIds": [
+      "VLESS"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-tiziyun",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "全平台自研客户端与通用订阅，具体软件格式仍待核对",
+    "status": "pending"
+  },
+  {
+    "compatibilityId": "compat-69",
+    "brandId": "lingdongcloud",
+    "planId": "all",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": "mihomo",
+    "protocolIds": [
+      "VLESS",
+      "Trojan"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-lingdongcloud",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "历史档案，当前兼容性未知",
+    "status": "unknown"
+  },
+  {
+    "compatibilityId": "compat-70",
+    "brandId": "lingdongcloud",
+    "planId": "all",
+    "clientId": "shadowrocket",
+    "platformId": "ios",
+    "coreId": null,
+    "protocolIds": [
+      "VLESS",
+      "Trojan"
+    ],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-lingdongcloud",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "历史档案，当前兼容性未知",
+    "status": "unknown"
+  },
+  {
+    "compatibilityId": "compat-71",
+    "brandId": "wavenet",
+    "planId": "all",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": "mihomo",
+    "protocolIds": [],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-wavenet",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "历史档案，当前兼容性未知",
+    "status": "unknown"
+  },
+  {
+    "compatibilityId": "compat-72",
+    "brandId": "wavenet",
+    "planId": "all",
+    "clientId": "shadowrocket",
+    "platformId": "ios",
+    "coreId": null,
+    "protocolIds": [],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-wavenet",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "历史档案，当前兼容性未知",
+    "status": "unknown"
+  },
+  {
+    "compatibilityId": "compat-73",
+    "brandId": "edgenova",
+    "planId": "all",
+    "clientId": "clash-verge-rev",
+    "platformId": "windows",
+    "coreId": "mihomo",
+    "protocolIds": [],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-edgenova",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "历史档案，当前兼容性未知",
+    "status": "unknown"
+  },
+  {
+    "compatibilityId": "compat-74",
+    "brandId": "edgenova",
+    "planId": "all",
+    "clientId": "shadowrocket",
+    "platformId": "ios",
+    "coreId": null,
+    "protocolIds": [],
+    "formatIds": [],
+    "supportType": "needs_verification",
+    "sourceId": "src-v22-edgenova",
+    "evidenceId": null,
+    "verifiedAt": null,
+    "limitations": "历史档案，当前兼容性未知",
+    "status": "unknown"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "conf-kuaili-url",
+    "brandId": "kuaili",
+    "field": "registrationUrl",
+    "detail": "原清单曾记录错误双 HTTPS 文本；现采纳原始已修正版 https://work.kuailicloud.cc/#/?code=AiqyM8oG，错误原文仅留档追溯。"
+  },
+  {
+    "id": "conf-kuaili-sub",
+    "brandId": "kuaili",
+    "field": "thirdPartySubscription",
+    "detail": "快狸第三方订阅（Clash/Shadowrocket）仅限一次性套餐，但当前资料缺少一次性套餐价格明细；年付 30GB 未说明重置周期。"
+  },
+  {
+    "id": "conf-worryfree-client",
+    "brandId": "worryfree",
+    "field": "clientCompatibility",
+    "detail": "旧汇总提及第三方订阅，但专属客户端正文存在冲突，本站保留待核实状态，不自动标为兼容。"
+  },
+  {
+    "id": "conf-roxi-metadata",
+    "brandId": "roxi",
+    "field": "entryAndMissing",
+    "detail": "档案开头已提供注册链接 https://www.roxi123.us/leon 与 2026 运营记载，末尾缺失列表仍记未获取；两处事实并存保留，邀请码 leon 非已知折扣。"
+  },
+  {
+    "id": "conf-breezenet-prices",
+    "brandId": "breezenet",
+    "field": "planPrices",
+    "detail": "详细价格表（137元/年100GB/月、27元/月200GB）与旧摘要并存，以详细价格表优先、旧摘要留档。"
+  },
+  {
+    "id": "conf-lingdong-wavenet",
+    "brandId": "lingdongcloud / wavenet",
+    "field": "missingTrafficCol",
+    "detail": "灵动云、浪网个别历史价格行存在流量列缺失或列数不齐，解析时将缺失流量置 null，绝不将“每月”充当流量值。"
+  },
+  {
+    "id": "conf-indexable-rule",
+    "brandId": "site-wide",
+    "field": "indexableDefault",
+    "detail": "全局默认规范要求 indexable: true，V27.0 要求开发默认 indexable: false；按用户访谈确认采纳开发默认 indexable: false + 生产候选构建 INDEXABLE=true 双态机制。"
+  },
+  {
+    "id": "conf-missing-seo-docs",
+    "brandId": "site-wide",
+    "field": "v60AndV20Docs",
+    "detail": "工作区及外部资料目录未附带《上线前搜索引擎_SEO_GEO_AEO_基础设施初始化_V6.0.txt》与《高级预防性_SEO_GEO_AEO_全站审计_V2.0.txt》原文，已按 V27.0 第 02.3、28–31 节规范落地全套 SEO 初始化与只读审计。"
+  }
+]

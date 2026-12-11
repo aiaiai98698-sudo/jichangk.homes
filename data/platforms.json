@@ -1,0 +1,114 @@
+[
+  {
+    "id": "windows",
+    "name": "Windows",
+    "fullName": "Windows 10 / 11 桌面系统",
+    "archs": [
+      "x86_64 (amd64)",
+      "ARM64"
+    ],
+    "recommendedClients": [
+      "clash-verge-rev",
+      "v2rayn",
+      "flclash",
+      "hiddify",
+      "karing",
+      "clash-party"
+    ],
+    "canonicalUrl": "/platforms/windows/",
+    "summary": "桌面端生态最完整，Clash Verge Rev、v2rayN 等支持系统代理与 TUN 虚拟网卡模式。"
+  },
+  {
+    "id": "macos",
+    "name": "macOS",
+    "fullName": "macOS (Apple Silicon & Intel)",
+    "archs": [
+      "arm64 (M系列)",
+      "x86_64 (Intel)"
+    ],
+    "recommendedClients": [
+      "clash-verge-rev",
+      "surge-mac",
+      "flclash",
+      "hiddify",
+      "karing",
+      "sing-box-macos"
+    ],
+    "canonicalUrl": "/platforms/macos/",
+    "summary": "区分 Apple Silicon 与 Intel 安装包，注意系统代理、增强模式与 Gatekeeper 安装权限。"
+  },
+  {
+    "id": "android",
+    "name": "Android",
+    "fullName": "Android 移动系统",
+    "archs": [
+      "arm64-v8a",
+      "armeabi-v7a"
+    ],
+    "recommendedClients": [
+      "v2rayng",
+      "clash-meta-for-android",
+      "flclash",
+      "nekobox-android",
+      "hiddify",
+      "karing",
+      "sing-box-android"
+    ],
+    "canonicalUrl": "/platforms/android/",
+    "summary": "通过官方 GitHub Release 或 F-Droid/Play 商店安装，注意内核与 VpnService 权限冲突。"
+  },
+  {
+    "id": "ios",
+    "name": "iOS / iPadOS",
+    "fullName": "iPhone 与 iPad 系统",
+    "archs": [
+      "arm64"
+    ],
+    "recommendedClients": [
+      "shadowrocket",
+      "stash",
+      "quantumult-x",
+      "surge-ios",
+      "sing-box-ios",
+      "streisand"
+    ],
+    "canonicalUrl": "/platforms/ios/",
+    "summary": "需通过对应地区 App Store 获取正版客户端，Shadowrocket 与 Stash 为常见付费选项。"
+  },
+  {
+    "id": "linux",
+    "name": "Linux",
+    "fullName": "Linux 桌面与服务端发行版",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "recommendedClients": [
+      "clash-verge-rev",
+      "v2raya",
+      "sing-box-desktop",
+      "hiddify",
+      "flclash"
+    ],
+    "canonicalUrl": "/platforms/linux/",
+    "summary": "支持 AppImage/deb/rpm/tar 包与 Web UI（如 v2rayA），TUN 模式需检查内核与权限配置。"
+  },
+  {
+    "id": "openwrt",
+    "name": "OpenWrt",
+    "fullName": "OpenWrt / ImmortalWrt 路由器固件",
+    "archs": [
+      "x86_64",
+      "aarch64",
+      "mipsel"
+    ],
+    "recommendedClients": [
+      "openclash",
+      "passwall2",
+      "nikki",
+      "homeproxy"
+    ],
+    "canonicalUrl": "/platforms/openwrt/",
+    "summary": "高度依赖固件架构、nftables/iptables 防火墙及内核版本，安装前必须核对固件与磁盘空间。"
+  }
+]

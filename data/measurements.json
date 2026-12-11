@@ -1,0 +1,40 @@
+[
+  {
+    "measurementId": "meas-gsy-20261019-text",
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "observedAt": "2026-10-19",
+    "timeWindow": "非晚高峰",
+    "sourceType": "user_supplied",
+    "sourceLabel": "用户提供文字记录（缺少原始截图与测试环境说明）",
+    "reviewStatus": "historical",
+    "limitations": "缺少原始测速图、后端运营商、并发数、客户端版本与套餐说明，不可作为本站独立实测或长期稳定性保证。",
+    "regions": [
+      {
+        "region": "香港",
+        "latencyMs": 22,
+        "downloadMbps": 529
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 41,
+        "downloadMbps": 114
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 46,
+        "downloadMbps": 387
+      },
+      {
+        "region": "日本",
+        "latencyMs": 57,
+        "downloadMbps": 135
+      },
+      {
+        "region": "美国",
+        "latencyMs": 143,
+        "downloadMbps": 18
+      }
+    ]
+  }
+]

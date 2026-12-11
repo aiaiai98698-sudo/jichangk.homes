@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" fill="none" role="img" aria-label="机场订阅与客户端加载流程技术原理示意图">
+  <rect width="960" height="320" rx="18" fill="#101827"/>
+  <rect x="16" y="16" width="928" height="288" rx="14" fill="#172235" stroke="#334155"/>
+  <text x="36" y="52" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#F1F5F9">机场订阅拉取与本地执行流程（技术原理示意）</text>
+  <g font-family="system-ui, sans-serif">
+    <rect x="36" y="96" width="186" height="120" rx="12" fill="#1E2B40" stroke="#7256C7"/>
+    <text x="54" y="130" font-size="14" font-weight="700" fill="#B8E7D8">1. 套餐与权限</text>
+    <text x="54" y="156" font-size="12" fill="#F1F5F9">确认是否支持第三方</text>
+    <text x="54" y="176" font-size="12" fill="#B3C0D1">或仅限自研客户端</text>
+
+    <rect x="268" y="96" width="186" height="120" rx="12" fill="#1E2B40" stroke="#334155"/>
+    <text x="286" y="130" font-size="14" font-weight="700" fill="#B8E7D8">2. 订阅链接(含Token)</text>
+    <text x="286" y="156" font-size="12" fill="#F1F5F9">HTTPS 拉取配置文件</text>
+    <text x="286" y="176" font-size="12" fill="#F08B94">敏感令牌切勿外泄</text>
+
+    <rect x="500" y="96" width="186" height="120" rx="12" fill="#1E2B40" stroke="#359B8C"/>
+    <text x="518" y="130" font-size="14" font-weight="700" fill="#54C6A0">3. 客户端解析</text>
+    <text x="518" y="156" font-size="12" fill="#F1F5F9">识别 YAML/JSON/URI</text>
+    <text x="518" y="176" font-size="12" fill="#B3C0D1">注入本地分流与DNS</text>
+
+    <rect x="732" y="96" width="192" height="120" rx="12" fill="#1E2B40" stroke="#54C6A0"/>
+    <text x="750" y="130" font-size="14" font-weight="700" fill="#54C6A0">4. 内核握手传输</text>
+    <text x="750" y="156" font-size="12" fill="#F1F5F9">系统代理或 TUN 接管</text>
+    <text x="750" y="176" font-size="12" fill="#B3C0D1">按协议连接节点出口</text>
+  </g>
+  <path d="M222 156H268M454 156H500M686 156H732" stroke="#54C6A0" stroke-width="2.5"/>
+  <text x="36" y="264" font-family="system-ui, sans-serif" font-size="12" fill="#B3C0D1">注：本站不收集、不存储、不转换任何用户私人订阅地址。</text>
+  <text x="724" y="290" font-family="system-ui, sans-serif" font-size="12" fill="#B3C0D1" opacity="0.35">机场跨 JichangK · jichangk.homes</text>
+</svg>

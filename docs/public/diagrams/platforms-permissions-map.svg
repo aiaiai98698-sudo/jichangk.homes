@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" fill="none" role="img" aria-label="六大操作系统代理权限、内核要求与分发渠道对照图">
+  <rect width="960" height="400" rx="18" fill="#101827"/>
+  <rect x="16" y="16" width="928" height="368" rx="14" fill="#172235" stroke="#334155"/>
+  <text x="36" y="50" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#F1F5F9">六大操作系统网络权限与客户端生态对照（概念示意）</text>
+  <text x="36" y="74" font-family="system-ui, sans-serif" font-size="13" fill="#B3C0D1">跨平台使用前须分别核对 CPU 架构、系统代理/虚拟网卡权限及正规下载授权来源。</text>
+
+  <g font-family="system-ui, sans-serif">
+    <rect x="36" y="98" width="286" height="116" rx="10" fill="#1E2B40" stroke="#7256C7"/>
+    <text x="52" y="126" font-size="14" font-weight="700" fill="#B8E7D8">Windows (x64 / ARM64)</text>
+    <text x="52" y="150" font-size="12" fill="#F1F5F9">机制：WinINET 系统代理 / WinTUN 服务</text>
+    <text x="52" y="172" font-size="12" fill="#B3C0D1">代表端：Clash Verge Rev · v2rayN · FlClash</text>
+    <text x="52" y="194" font-size="12" fill="#54C6A0">授权：开源免费为主 · 注意 WebView2/.NET</text>
+
+    <rect x="337" y="98" width="286" height="116" rx="10" fill="#1E2B40" stroke="#7256C7"/>
+    <text x="353" y="126" font-size="14" font-weight="700" fill="#B8E7D8">macOS (Apple Silicon / Intel)</text>
+    <text x="353" y="150" font-size="12" fill="#F1F5F9">机制：System Proxy / Helper / NetworkExt</text>
+    <text x="353" y="172" font-size="12" fill="#B3C0D1">代表端：Clash Verge Rev · Surge Mac · Stash</text>
+    <text x="353" y="194" font-size="12" fill="#E7B96B">核对：区分 arm64/x86_64 与 Gatekeeper</text>
+
+    <rect x="638" y="98" width="286" height="116" rx="10" fill="#1E2B40" stroke="#359B8C"/>
+    <text x="654" y="126" font-size="14" font-weight="700" fill="#54C6A0">Linux (Desktop / Server)</text>
+    <text x="654" y="150" font-size="12" fill="#F1F5F9">机制：环境变量 / CAP_NET_ADMIN / systemd</text>
+    <text x="654" y="172" font-size="12" fill="#B3C0D1">代表端：v2rayA · sing-box · Clash Verge Rev</text>
+    <text x="654" y="194" font-size="12" fill="#E7B96B">前提：必须确认机场开放标准第三方订阅</text>
+
+    <rect x="36" y="232" width="286" height="116" rx="10" fill="#1E2B40" stroke="#359B8C"/>
+    <text x="52" y="260" font-size="14" font-weight="700" fill="#54C6A0">Android (arm64-v8a / v7a)</text>
+    <text x="52" y="284" font-size="12" fill="#F1F5F9">机制：VpnService（同时仅允许 1 个活跃）</text>
+    <text x="52" y="306" font-size="12" fill="#B3C0D1">代表端：v2rayNG · CMFA · FlClash · Hiddify</text>
+    <text x="52" y="328" font-size="12" fill="#F08B94">警示：NekoBox 已于 2026-11 归档</text>
+
+    <rect x="337" y="232" width="286" height="116" rx="10" fill="#1E2B40" stroke="#E7B96B"/>
+    <text x="353" y="260" font-size="14" font-weight="700" fill="#E7B96B">iOS / iPadOS (App Store)</text>
+    <text x="353" y="284" font-size="12" fill="#F1F5F9">机制：NEPacketTunnelProvider 沙盒隧道</text>
+    <text x="353" y="306" font-size="12" fill="#B3C0D1">代表端：Shadowrocket · Stash · Surge 5</text>
+    <text x="353" y="328" font-size="12" fill="#F08B94">红线：商店付费买断 ≠ 机场套餐；禁用共享 ID</text>
+
+    <rect x="638" y="232" width="286" height="116" rx="10" fill="#1E2B40" stroke="#E7B96B"/>
+    <text x="654" y="260" font-size="14" font-weight="700" fill="#E7B96B">OpenWrt / ImmortalWrt 路由</text>
+    <text x="654" y="284" font-size="12" fill="#F1F5F9">机制：fw3(iptables) vs fw4(nftables) + DNS</text>
+    <text x="654" y="306" font-size="12" fill="#B3C0D1">代表端：OpenClash · PassWall2 · Nikki · HomeProxy</text>
+    <text x="654" y="328" font-size="12" fill="#E7B96B">门槛：严查 Flash 存储、RAM 与芯片架构</text>
+  </g>
+  <text x="724" y="374" font-family="system-ui, sans-serif" font-size="12" fill="#B3C0D1" opacity="0.35">机场跨 JichangK · jichangk.homes</text>
+</svg>

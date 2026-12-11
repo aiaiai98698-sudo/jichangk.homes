@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380" fill="none" role="img" aria-label="月付、年付与一次性流量套餐按月用量盈亏平衡算术示意图">
+  <rect width="960" height="380" rx="18" fill="#101827"/>
+  <rect x="16" y="16" width="928" height="348" rx="14" fill="#172235" stroke="#334155"/>
+  <text x="36" y="50" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#F1F5F9">周期 vs 一次性流量盈亏平衡算术示意图（基于光速云三档真实报价）</text>
+  <text x="36" y="74" font-family="system-ui, sans-serif" font-size="13" fill="#B3C0D1">算术口径：轻量版 99 元/年(月均 8.25 元, 上限 69GB/月) · 极速版 25 元/月(168GB/月) · 147 元一次性(247GB 总额, 0.595 元/GB)</text>
+
+  <!-- Grid -->
+  <g stroke="#29374B" stroke-width="1">
+    <line x1="90" y1="110" x2="880" y2="110"/>
+    <line x1="90" y1="165" x2="880" y2="165"/>
+    <line x1="90" y1="220" x2="880" y2="220"/>
+    <line x1="90" y1="275" x2="880" y2="275"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="12" fill="#B3C0D1">
+    <text x="36" y="114">60元/月</text>
+    <text x="36" y="169">40元/月</text>
+    <text x="36" y="224">25元/月</text>
+    <text x="36" y="279">8.25元</text>
+    <text x="90" y="308">月均 10GB</text>
+    <text x="275" y="308">14GB (年付临界)</text>
+    <text x="480" y="308">42GB (极速版临界)</text>
+    <text x="690" y="308">69GB (轻量上限)</text>
+    <text x="835" y="308">120GB+</text>
+  </g>
+
+  <!-- Lines -->
+  <!-- 147 onetime proportional line: 0.595 * usage -->
+  <path d="M90 278 L275 266 L480 220 L690 162 L870 105" stroke="#54C6A0" stroke-width="3" fill="none"/>
+  <!-- 极速版 25/mo flat -->
+  <line x1="90" y1="220" x2="880" y2="220" stroke="#8CA9D6" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <!-- 轻量版 8.25/mo equiv capped at 69GB -->
+  <line x1="90" y1="275" x2="690" y2="275" stroke="#E7B96B" stroke-width="2.5"/>
+  <circle cx="275" cy="275" r="5" fill="#E7B96B"/>
+  <circle cx="480" cy="220" r="5" fill="#54C6A0"/>
+
+  <!-- Legend -->
+  <rect x="110" y="116" width="336" height="84" rx="10" fill="#1E2B40" stroke="#334155"/>
+  <text x="128" y="140" font-family="system-ui, sans-serif" font-size="12" fill="#54C6A0">━━ 147 元一次性折算月摊（约 0.595 元 × 月用量）</text>
+  <text x="128" y="162" font-family="system-ui, sans-serif" font-size="12" fill="#8CA9D6">╍╍ 极速版 25 元/月（固定 25 元，月上限 168GB）</text>
+  <text x="128" y="184" font-family="system-ui, sans-serif" font-size="12" fill="#E7B96B">━━ 轻量版折合 8.25 元/月（预付 99 元，限 69GB/月）</text>
+
+  <text x="36" y="340" font-family="system-ui, sans-serif" font-size="12" fill="#B3C0D1">临界结论：月均不足 14GB 时一次性按算术最省且无重置浪费；超过 42GB/月则极速版月付更划算。</text>
+  <text x="724" y="352" font-family="system-ui, sans-serif" font-size="12" fill="#B3C0D1" opacity="0.35">机场跨 JichangK · jichangk.homes</text>
+</svg>

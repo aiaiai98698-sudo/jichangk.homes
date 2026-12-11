@@ -1,0 +1,225 @@
+[
+  {
+    "id": "diag-win-start",
+    "platform": "windows",
+    "clientType": "desktop",
+    "issue": "Windows 客户端无法启动或闪退",
+    "answerFirst": "优先检查系统位数（x64/ARM64）、.NET / WebView2 运行时依赖、安全软件误拦截与端口占用。",
+    "causes": [
+      "缺少 WebView2 或 VC++ 运行库",
+      "安装包架构与 CPU 不匹配",
+      "安全软件将内核进程隔离",
+      "7890/10808 等本地端口被占用"
+    ],
+    "steps": [
+      "对照官方仓库确认系统架构（amd64 或 arm64）",
+      "检查安装目录是否被安全软件隔离内核可执行文件",
+      "更换无中文/特殊字符路径或检查端口占用后重试",
+      "如更改过系统设置，先记录原配置再恢复默认"
+    ],
+    "reversible": true,
+    "link": "/platforms/windows/"
+  },
+  {
+    "id": "diag-mac-gatekeeper",
+    "platform": "macos",
+    "clientType": "desktop",
+    "issue": "macOS 安装提示已损坏或无法打开",
+    "answerFirst": "通常是 macOS Gatekeeper 校验与芯片架构（Apple Silicon arm64 vs Intel x86_64）匹配问题，切勿安装来历不明的修改版。",
+    "causes": [
+      "下载了错误芯片架构包",
+      "非 App Store 分发的开源软件首次运行受拦截"
+    ],
+    "steps": [
+      "先核对软件是否来自官方 GitHub Releases 或官方 App Store",
+      "核对芯片类型（关于本机：Apple M 系列选 arm64，Intel 选 x86_64）",
+      "在系统设置「隐私与安全性」中按官方指南确认来源"
+    ],
+    "reversible": true,
+    "link": "/platforms/macos/"
+  },
+  {
+    "id": "diag-android-vpn",
+    "platform": "android",
+    "clientType": "mobile",
+    "issue": "Android 客户端无法连接或后台被杀",
+    "answerFirst": "检查是否同时开启了多个 VPN 应用（Android 同一时间仅允许一个 VpnService），以及省电策略与内核匹配。",
+    "causes": [
+      "与其它 VPN/加速器冲突",
+      "系统省电策略限制后台存活",
+      "APK 架构（arm64-v8a）不匹配"
+    ],
+    "steps": [
+      "关闭其他正在运行的 VPN 服务",
+      "在系统设置检查应用的电池优化与后台权限",
+      "从官方发行渠道核对最新版与架构"
+    ],
+    "reversible": true,
+    "link": "/platforms/android/"
+  },
+  {
+    "id": "diag-ios-sub",
+    "platform": "ios",
+    "clientType": "mobile",
+    "issue": "iPhone / Shadowrocket 订阅导入失败",
+    "answerFirst": "最常见原因包括机场套餐本身不支持第三方订阅、导入时复制了多余空格、网络环境阻断订阅域名或软件格式不匹配。",
+    "causes": [
+      "部分品牌/套餐仅限自研客户端（如快狸常规月付）",
+      "订阅接口要求特定 User-Agent 或格式转换",
+      "本地网络无法解析订阅域名"
+    ],
+    "steps": [
+      "先在 K-Bridge 兼容性查询核对当前品牌与套餐是否支持第三方订阅",
+      "确认复制的完整订阅 URL 无首尾空格或换行",
+      "切勿将私人订阅上传到不明在线转换网站；优先使用机场面板自带的对应客户端导入入口"
+    ],
+    "reversible": true,
+    "link": "/platforms/ios/"
+  },
+  {
+    "id": "diag-linux-tun",
+    "platform": "linux",
+    "clientType": "desktop",
+    "issue": "Linux 客户端 TUN 模式无法接管流量",
+    "answerFirst": "Linux 下 TUN 虚拟网卡通常需要内核 `tun` 模块与提权能力（`CAP_NET_ADMIN` / root），与普通用户态系统代理不同。",
+    "causes": [
+      "缺少 `/dev/net/tun` 设备权限",
+      "未赋予内核 `cap_net_admin` 权限",
+      "桌面环境（Wayland/X11）未读取环境变量代理"
+    ],
+    "steps": [
+      "先测试标准系统代理或手动配置 HTTP/SOCKS5 端口确认节点本身可用",
+      "检查服务管理脚本或官方教程对 `setcap` 权限的要求",
+      "修改网络服务前记录原始 `resolv.conf` 与路由状态"
+    ],
+    "reversible": true,
+    "link": "/platforms/linux/"
+  },
+  {
+    "id": "diag-openwrt-fw",
+    "platform": "openwrt",
+    "clientType": "router",
+    "issue": "OpenWrt 固件安装失败或无法转发",
+    "answerFirst": "OpenWrt 插件高度绑定防火墙架构（iptables vs nftables）、CPU 指令集及剩余 Flash 空间，不能跨大版本混装 ipk。",
+    "causes": [
+      "fw3 (iptables) 与 fw4 (nftables) 防火墙不匹配",
+      "路由器剩余存储空间不足以放下 Mihomo/sing-box 内核",
+      "缺少 kmod-nft-tproxy 等内核模块"
+    ],
+    "steps": [
+      "确认固件是 OpenWrt 21/22/23/24 或 ImmortalWrt 及架构",
+      "核对 OpenClash/Nikki/HomeProxy 各自依赖的防火墙类型",
+      "保留原始路由器配置备份，出现断网可回滚配置"
+    ],
+    "reversible": true,
+    "link": "/platforms/openwrt/"
+  },
+  {
+    "id": "diag-format-err",
+    "platform": "all",
+    "clientType": "all",
+    "issue": "订阅格式错误或节点全部不可见",
+    "answerFirst": "支持某个协议（如 VLESS）不代表能直接解析另一种配置格式（如将 Clash YAML 强行导入仅读节点 URI 的工具，或反之）。",
+    "causes": [
+      "客户端期望 Clash YAML 但机场只返回 Base64 节点或 sing-box JSON",
+      "内核版本过旧无法识别新协议字段（如 Hysteria 2 / AnyTLS）"
+    ],
+    "steps": [
+      "在 K-Format 核对客户端与配置格式映射",
+      "检查机场后台是否区分「Clash 订阅」与「通用/V2Ray 订阅」入口",
+      "更新到官方最新维护版本（勿使用已归档停止维护的老旧内核）"
+    ],
+    "reversible": true,
+    "link": "/formats/"
+  },
+  {
+    "id": "diag-sub-update",
+    "platform": "all",
+    "clientType": "all",
+    "issue": "订阅更新超时或拉取失败",
+    "answerFirst": "订阅拉取本身是一次 HTTPS 请求，本地代理开启全局或旧规则失效时常会自相矛盾导致更新超时。",
+    "causes": [
+      "订阅域名在当前网络环境被阻断或 DNS 污染",
+      "开启了失效节点作为代理去更新订阅",
+      "订阅令牌已重置或套餐已过期"
+    ],
+    "steps": [
+      "记录原代理状态后，尝试直连或切换可用节点后更新订阅",
+      "登录机场官网核对套餐余量、有效期与最新订阅入口"
+    ],
+    "reversible": true,
+    "link": "/diagnostics/"
+  },
+  {
+    "id": "diag-timeout",
+    "platform": "all",
+    "clientType": "all",
+    "issue": "全部节点超时或局部地区突然断流",
+    "answerFirst": "单次连接超时不能立即等同于机场跑路，需区分本地时间误差、本地网络切换、DNS 解析失败与单节点维护。",
+    "causes": [
+      "系统时间误差过大（影响 TLS 与 VMess 鉴权）",
+      "宽带/Wi-Fi 切换导致本地监听或 TUN 路由失效",
+      "单节点或单地区临时维护"
+    ],
+    "steps": [
+      "先同步系统时间（建议开启自动网络对时）",
+      "切换 2–3 个不同地区节点交叉测试，排除单节点波动",
+      "更新一次订阅并检查机场公告"
+    ],
+    "reversible": true,
+    "link": "/diagnostics/"
+  },
+  {
+    "id": "diag-dns",
+    "platform": "all",
+    "clientType": "all",
+    "issue": "能连上节点但网页打不开（DNS 异常）",
+    "answerFirst": "DNS 解析异常表现为 IP 可通但域名无法打开，或国内网站变慢，通常源于系统代理与客户端内置 DNS 冲突。",
+    "causes": [
+      "客户端 Fake-IP / Redir-Host DNS 与浏览器安全 DNS (DoH) 冲突",
+      "关闭客户端后未正常恢复系统 DNS 配置"
+    ],
+    "steps": [
+      "尝试暂关浏览器内单独开启的自定义 DoH 排查冲突",
+      "核对客户端退出前是否自动清理系统代理与 DNS 设置"
+    ],
+    "reversible": true,
+    "link": "/network/"
+  },
+  {
+    "id": "diag-sysproxy",
+    "platform": "all",
+    "clientType": "desktop",
+    "issue": "系统代理开启后部分终端或软件不走代理",
+    "answerFirst": "系统代理仅是操作系统提供的推荐环境变量，命令行工具、部分桌面应用及游戏默认不遵循系统代理，需理解系统代理与 TUN 模式的区别。",
+    "causes": [
+      "CLI/终端、Docker 或部分 Electron 应用默认忽略系统 HTTP 代理",
+      "系统代理地址被其他软件覆盖"
+    ],
+    "steps": [
+      "阅读系统代理与 TUN 原理对比，按需仅在必要场景启用 TUN 或应用内单独配置代理端口",
+      "使用完毕确认恢复原网络设置"
+    ],
+    "reversible": true,
+    "link": "/formats/"
+  },
+  {
+    "id": "diag-ai-block",
+    "platform": "all",
+    "clientType": "all",
+    "issue": "能打开普通网站但 ChatGPT / Claude / Gemini 提示不可用",
+    "answerFirst": "网络连接畅通不等于满足 AI 平台条件，AI 工具同时核查出口 IP 地区、风控标记、账户注册地、组织策略与会员资格。",
+    "causes": [
+      "出口 IP 落在平台未支持地区（如香港节点常见不可直接访问网页版 AI）",
+      "IP 风险分值过高或浏览器缓存残留旧地区 Cookie",
+      "账号自身受地区、年龄或组织规则限制"
+    ],
+    "steps": [
+      "查看机场跨 AI 场景说明，区分网络连通与账号资格",
+      "核对官方支持地区列表，不采用违规绕过手段",
+      "清除对应平台本地异常会话后按合规地区与账户规则访问"
+    ],
+    "reversible": true,
+    "link": "/scenarios/"
+  }
+]

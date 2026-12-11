@@ -1,0 +1,33 @@
+{
+  "name": "jichangk-homes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "机场跨 JichangK — 中文机场推荐与跨平台网络知识门户",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node scripts/build-ui-views.mjs && vitepress dev docs",
+    "build": "node scripts/build-ui-views.mjs && vitepress build docs && node scripts/postbuild.mjs",
+    "build:staging": "node scripts/build-ui-views.mjs && INDEXABLE=false OUT_DIR=.vitepress/dist-staging vitepress build docs && INDEXABLE=false OUT_DIR=.vitepress/dist-staging node scripts/postbuild.mjs",
+    "build:prod-candidate": "node scripts/build-ui-views.mjs && INDEXABLE=true OUT_DIR=.vitepress/dist-prod vitepress build docs && INDEXABLE=true OUT_DIR=.vitepress/dist-prod node scripts/postbuild.mjs",
+    "preview": "vitepress preview docs --port 4173",
+    "typecheck": "vue-tsc --noEmit",
+    "test:data": "node scripts/verify-data.mjs",
+    "audit:seo": "node scripts/audit-seo.mjs",
+    "test:e2e": "node scripts/verify-e2e.mjs",
+    "indexnow:dry": "node scripts/indexnow.mjs --dry-run",
+    "verify": "npm run test:data && npm run build && npm run build:staging && npm run audit:seo && npm run test:e2e"
+  },
+  "devDependencies": {
+    "pagefind": "^1.3.0",
+    "playwright": "^1.52.0",
+    "sharp": "^0.33.5",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3",
+    "vitepress": "^1.6.3",
+    "vue": "^3.5.13",
+    "vue-tsc": "^2.2.8"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "project": "机场跨 JichangK",
+  "domain": "https://jichangk.homes",
+  "auditDate": "2026-12-11",
+  "specVersions": [
+    "V2.0 (2026-12-10)",
+    "V6.0 (2026-12-10)"
+  ],
+  "scope": {
+    "stagingPages": 85,
+    "prodDefaultPages": 85,
+    "sitemapUrls": 83,
+    "defaultIndexable": true
+  },
+  "evaluatedCoveragePct": 86.1,
+  "provisionalEvaluatedScore": 100,
+  "statusCounts": {
+    "PASS": 24,
+    "FAIL": 0,
+    "WARN": 0,
+    "BLOCKED": 4,
+    "NOT_RUN": 0,
+    "N/A": 0
+  },
+  "completedRounds": [
+    "Round-1 Read-Only Baseline (5 real findings logged)",
+    "V6.0 Local Targeted Fixes (5 files)",
+    "Round-2 Full Retest"
+  ],
+  "blockersAwaitingDeploymentOrHuman": [
+    "CRAWL-06: 正式线上 HTTP/CDN/HTTPS 响应核验（未部署）",
+    "GEO-05: 外部生成式 AI 搜索平台抓取/引用核验（未部署）",
+    "FACT-04: reports/prelaunch-signoff-checklist.md 34 条推广入口与 24 项证据人工签核",
+    "UX-05: 正式线上服务器与 CrUX 现场用户指标 / 站长平台日志（未部署）"
+  ]
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#FAFAFC"/>
+  <rect x="36" y="36" width="1128" height="558" rx="28" fill="#FFFFFF" stroke="#DFE0EA" stroke-width="2"/>
+  <rect x="64" y="64" width="68" height="68" rx="18" fill="#7256C7"/>
+  <path d="M84 82V114M112 82L91 98L112 114" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="112" cy="98" r="4" fill="#B8E7D8"/>
+  <text x="152" y="96" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif" font-size="30" font-weight="800" fill="#28263B">机场跨 JichangK</text>
+  <text x="152" y="124" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="600" fill="#7256C7">Kinetic · Knowledge · Konnect · https://jichangk.homes</text>
+  <text x="64" y="242" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif" font-size="52" font-weight="800" fill="#28263B">跨越设备边界，连接更多可能。</text>
+  <text x="64" y="304" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif" font-size="26" fill="#75768A">中文机场推荐 · 跨平台客户端 · 品牌评测 · 兼容性矩阵 · 套餐价格研究</text>
+  <rect x="64" y="368" width="248" height="66" rx="14" fill="#F0EDFA"/>
+  <text x="88" y="408" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#7256C7">K-Bridge 跨端兼容</text>
+  <rect x="332" y="368" width="248" height="66" rx="14" fill="#E7F4F0"/>
+  <text x="356" y="408" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#359B8C">K-Format 订阅格式</text>
+  <rect x="600" y="368" width="248" height="66" rx="14" fill="#101827"/>
+  <text x="624" y="408" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#F1F5F9">K-Review 34品牌研究</text>
+  <rect x="868" y="368" width="268" height="66" rx="14" fill="#343053"/>
+  <text x="892" y="408" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#B8E7D8">K-Evidence 实测档案</text>
+  <text x="64" y="544" font-family="system-ui, sans-serif" font-size="18" fill="#75768A">基于真实资料、原始测速截图与可追溯事实状态构建 · 无虚构评分与排名</text>
+</svg>

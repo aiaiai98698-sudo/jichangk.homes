@@ -1,0 +1,121 @@
+{
+  "measuredAt": "2026-12-11",
+  "scope": "local-lab-simulation-only (not real-user CrUX field data)",
+  "targets": {
+    "lcpMaxMs": 2500,
+    "clsMax": 0.1
+  },
+  "allWithinLabTargets": true,
+  "results": [
+    {
+      "profile": "desktop-1440",
+      "route": "/",
+      "lcpMs": 428,
+      "cls": 0,
+      "fcpMs": 428,
+      "domContentLoadedMs": 209,
+      "jsCount": 24,
+      "jsKB": 1188.7,
+      "cssKB": 40.8
+    },
+    {
+      "profile": "desktop-1440",
+      "route": "/brands/guangsuyun/",
+      "lcpMs": 320,
+      "cls": 0,
+      "fcpMs": 320,
+      "domContentLoadedMs": 259,
+      "jsCount": 23,
+      "jsKB": 1089.9,
+      "cssKB": 40.8
+    },
+    {
+      "profile": "desktop-1440",
+      "route": "/compatibility/",
+      "lcpMs": 384,
+      "cls": 0,
+      "fcpMs": 384,
+      "domContentLoadedMs": 339,
+      "jsCount": 25,
+      "jsKB": 1234.1,
+      "cssKB": 40.8
+    },
+    {
+      "profile": "desktop-1440",
+      "route": "/compare/",
+      "lcpMs": 408,
+      "cls": 0,
+      "fcpMs": 408,
+      "domContentLoadedMs": 361,
+      "jsCount": 25,
+      "jsKB": 1182.2,
+      "cssKB": 40.8
+    },
+    {
+      "profile": "desktop-1440",
+      "route": "/evidence/",
+      "lcpMs": 376,
+      "cls": 0,
+      "fcpMs": 376,
+      "domContentLoadedMs": 338,
+      "jsCount": 21,
+      "jsKB": 1025.9,
+      "cssKB": 40.8
+    },
+    {
+      "profile": "mobile-390",
+      "route": "/",
+      "lcpMs": 296,
+      "cls": 0,
+      "fcpMs": 296,
+      "domContentLoadedMs": 277,
+      "jsCount": 11,
+      "jsKB": 397.7,
+      "cssKB": 40.8
+    },
+    {
+      "profile": "mobile-390",
+      "route": "/brands/guangsuyun/",
+      "lcpMs": 276,
+      "cls": 0,
+      "fcpMs": 276,
+      "domContentLoadedMs": 266,
+      "jsCount": 10,
+      "jsKB": 320.8,
+      "cssKB": 40.8
+    },
+    {
+      "profile": "mobile-390",
+      "route": "/compatibility/",
+      "lcpMs": 316,
+      "cls": 0,
+      "fcpMs": 316,
+      "domContentLoadedMs": 308,
+      "jsCount": 10,
+      "jsKB": 343.7,
+      "cssKB": 40.8
+    },
+    {
+      "profile": "mobile-390",
+      "route": "/compare/",
+      "lcpMs": 228,
+      "cls": 0,
+      "fcpMs": 228,
+      "domContentLoadedMs": 222,
+      "jsCount": 9,
+      "jsKB": 266.3,
+      "cssKB": 40.8
+    },
+    {
+      "profile": "mobile-390",
+      "route": "/evidence/",
+      "lcpMs": 312,
+      "cls": 0,
+      "fcpMs": 312,
+      "domContentLoadedMs": 289,
+      "jsCount": 7,
+      "jsKB": 194.9,
+      "cssKB": 40.8
+    }
+  ]
+}

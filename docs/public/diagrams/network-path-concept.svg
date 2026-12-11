@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" fill="none" role="img" aria-label="通用网络代理路径概念示意图">
+  <rect width="960" height="320" rx="18" fill="#101827"/>
+  <rect x="16" y="16" width="928" height="288" rx="14" fill="#172235" stroke="#334155"/>
+  <text x="36" y="52" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#F1F5F9">通用代理网络路径概念图（非任何品牌真实物理拓扑）</text>
+  <g font-family="system-ui, sans-serif">
+    <rect x="36" y="102" width="150" height="98" rx="10" fill="#1E2B40" stroke="#334155"/>
+    <text x="54" y="138" font-size="13" font-weight="700" fill="#F1F5F9">用户终端设备</text>
+    <text x="54" y="164" font-size="12" fill="#B3C0D1">客户端 + 内核</text>
+
+    <rect x="220" y="102" width="150" height="98" rx="10" fill="#1E2B40" stroke="#8CA9D6"/>
+    <text x="238" y="138" font-size="13" font-weight="700" fill="#8CA9D6">本地接入与入口</text>
+    <text x="238" y="164" font-size="12" fill="#B3C0D1">直连或国内中转</text>
+
+    <rect x="404" y="102" width="156" height="98" rx="10" fill="#1E2B40" stroke="#E7B96B"/>
+    <text x="422" y="138" font-size="13" font-weight="700" fill="#E7B96B">跨境传输机制</text>
+    <text x="422" y="164" font-size="12" fill="#B3C0D1">IEPL / IPLC / 公网</text>
+
+    <rect x="594" y="102" width="150" height="98" rx="10" fill="#1E2B40" stroke="#54C6A0"/>
+    <text x="612" y="138" font-size="13" font-weight="700" fill="#54C6A0">落地出口节点</text>
+    <text x="612" y="164" font-size="12" fill="#B3C0D1">机房 / 商宽 / 原生IP</text>
+
+    <rect x="778" y="102" width="146" height="98" rx="10" fill="#1E2B40" stroke="#7256C7"/>
+    <text x="796" y="138" font-size="13" font-weight="700" fill="#B8E7D8">目标应用服务</text>
+    <text x="796" y="164" font-size="12" fill="#B3C0D1">平台地区与风控校验</text>
+  </g>
+  <path d="M186 151H220M370 151H404M560 151H594M744 151H778" stroke="#54C6A0" stroke-width="2" stroke-dasharray="4 4"/>
+  <text x="36" y="254" font-family="system-ui, sans-serif" font-size="12" fill="#B3C0D1">说明：虚线代表概念转发逻辑；具体城市路由与运营商关系须以独立核验拓扑为准，不得由节点名称直接推断。</text>
+  <text x="724" y="286" font-family="system-ui, sans-serif" font-size="12" fill="#B3C0D1" opacity="0.35">机场跨 JichangK · jichangk.homes</text>
+</svg>

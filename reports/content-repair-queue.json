@@ -1,0 +1,22 @@
+{
+  "auditDate": "2026-12-11",
+  "repairRequiredCount": 1,
+  "documentedConciseExceptionsCount": 0,
+  "repairQueue": [
+    {
+      "route": "/",
+      "pageType": "WebPage",
+      "tier": "Cluster-Pillar/Hub",
+      "targetMinHan": 8000,
+      "sourceHanChars": 791,
+      "renderedHanChars": 2727,
+      "renderRatio": 3.45,
+      "h2Count": 7,
+      "fingerprint": "95b72df025c650d1",
+      "duplicateCandidate": 0,
+      "exceptionReason": "",
+      "status": "WARN"
+    }
+  ],
+  "documentedConciseExceptions": []
+}

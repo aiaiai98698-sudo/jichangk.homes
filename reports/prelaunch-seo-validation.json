@@ -1,0 +1,55 @@
+{
+  "auditDate": "2026-12-11",
+  "defaultIndexable": true,
+  "stagingPages": 85,
+  "prodPages": 85,
+  "prodSitemapUrls": 83,
+  "quadrants": {
+    "A_contentIntegrityAndDepth": {
+      "status": "PASS",
+      "cluster38RangeHan": "8,506–10,865",
+      "featured14RangeHan": "4,910–6,384",
+      "sourceVsRenderedTruncations": 0
+    },
+    "B_technicalSeoGeoAeoAndCanonical": {
+      "status": "PASS",
+      "openCounts": {
+        "P0": 0,
+        "P1": 0,
+        "P2": 0,
+        "P3": 0
+      },
+      "round1FixedIds": [
+        "AUD-001",
+        "AUD-002",
+        "AUD-003",
+        "AUD-004",
+        "AUD-005"
+      ]
+    },
+    "C_internalLinksResourcesAndUx": {
+      "status": "PASS",
+      "brokenLinks": 0,
+      "brokenAnchors": 0,
+      "unreachableRoutes": 0,
+      "maxClickDepth": 2,
+      "maxJsChunkKB": 98.6,
+      "labPerformanceWithinTargets": true
+    },
+    "D_deploymentAndPlatformReadiness": {
+      "status": "LOCAL_READY_AWAITING_DEPLOYMENT",
+      "apacheReady": true,
+      "cloudflarePagesReady": true,
+      "liveDeploymentStatus": "BLOCKED (awaiting explicit user authorization)",
+      "searchPlatformSubmissionStatus": "BLOCKED (awaiting deployment & human verification)"
+    }
+  },
+  "summary": {
+    "totalOpenIssues": 0,
+    "P0": 0,
+    "P1": 0,
+    "P2": 0,
+    "P3": 0
+  },
+  "openIssues": []
+}

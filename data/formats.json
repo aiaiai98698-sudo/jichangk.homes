@@ -1,0 +1,23 @@
+[
+  {
+    "id": "clash-yaml",
+    "name": "Clash YAML 配置文件",
+    "extension": ".yaml / .yml",
+    "summary": "包含 proxies、proxy-groups、rules 分流规则的声明式 YAML 配置，供 Mihomo/Clash/Stash/OpenClash 等读取。",
+    "canonicalUrl": "/formats/clash-yaml/"
+  },
+  {
+    "id": "sing-box-json",
+    "name": "sing-box JSON 配置文件",
+    "extension": ".json",
+    "summary": "sing-box 生态专用结构化 JSON，区分 inbounds、outbounds、route 与 dns 模块。",
+    "canonicalUrl": "/formats/"
+  },
+  {
+    "id": "node-uri",
+    "name": "节点分享链接（URI）",
+    "extension": "vless:// / ss:// / trojan://",
+    "summary": "单节点参数编码或 Base64 节点列表，不含完整规则集，需由客户端自行套用本地分流规则。",
+    "canonicalUrl": "/formats/"
+  }
+]

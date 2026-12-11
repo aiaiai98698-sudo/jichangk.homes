@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" fill="none" role="img" aria-label="代理协议与配置格式分层技术原理示意图">
+  <rect width="960" height="400" rx="18" fill="#101827"/>
+  <rect x="16" y="16" width="928" height="368" rx="14" fill="#172235" stroke="#334155"/>
+  <text x="36" y="52" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#F1F5F9">代理协议与订阅配置格式对应示意（技术原理示意）</text>
+  <text x="36" y="76" font-family="system-ui, sans-serif" font-size="13" fill="#B3C0D1">支持同一传输协议不代表配置文件格式互相通用，导入失败常见原因在于格式不匹配。</text>
+
+  <rect x="36" y="108" width="260" height="232" rx="12" fill="#1E2B40" stroke="#334155"/>
+  <text x="56" y="138" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#B8E7D8">传输协议（节点如何通信）</text>
+  <text x="56" y="174" font-family="system-ui, sans-serif" font-size="13" fill="#F1F5F9">• VLESS / VMess</text>
+  <text x="56" y="206" font-family="system-ui, sans-serif" font-size="13" fill="#F1F5F9">• Trojan / Shadowsocks</text>
+  <text x="56" y="238" font-family="system-ui, sans-serif" font-size="13" fill="#F1F5F9">• Hysteria 2 / AnyTLS</text>
+  <text x="56" y="284" font-family="system-ui, sans-serif" font-size="12" fill="#E7B96B">注意：协议 ≠ 订阅格式</text>
+
+  <rect x="346" y="108" width="268" height="232" rx="12" fill="#1E2B40" stroke="#7256C7"/>
+  <text x="366" y="138" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#B8E7D8">配置格式（软件读取的结构）</text>
+  <text x="366" y="174" font-family="system-ui, sans-serif" font-size="13" fill="#F1F5F9">1. Clash YAML (.yaml)</text>
+  <text x="366" y="196" font-family="system-ui, sans-serif" font-size="12" fill="#B3C0D1">含节点、策略组与分流规则</text>
+  <text x="366" y="232" font-family="system-ui, sans-serif" font-size="13" fill="#F1F5F9">2. sing-box JSON (.json)</text>
+  <text x="366" y="254" font-family="system-ui, sans-serif" font-size="12" fill="#B3C0D1">含 inbound/outbound/route</text>
+  <text x="366" y="290" font-family="system-ui, sans-serif" font-size="13" fill="#F1F5F9">3. 节点 URI / Base64</text>
+  <text x="366" y="312" font-family="system-ui, sans-serif" font-size="12" fill="#B3C0D1">仅含节点连接参数，不含规则</text>
+
+  <rect x="664" y="108" width="260" height="232" rx="12" fill="#1E2B40" stroke="#359B8C"/>
+  <text x="684" y="138" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#54C6A0">订阅校验前提</text>
+  <text x="684" y="176" font-family="system-ui, sans-serif" font-size="13" fill="#F1F5F9">✓ 品牌/套餐允许第三方订阅</text>
+  <text x="684" y="210" font-family="system-ui, sans-serif" font-size="13" fill="#F1F5F9">✓ 订阅链接返回匹配格式</text>
+  <text x="684" y="244" font-family="system-ui, sans-serif" font-size="13" fill="#F1F5F9">✓ 内核版本支持节点协议</text>
+  <text x="684" y="278" font-family="system-ui, sans-serif" font-size="13" fill="#F1F5F9">✓ 未超出设备与并发限制</text>
+
+  <path d="M296 224H346M614 224H664" stroke="#54C6A0" stroke-width="2.5"/>
+  <text x="724" y="370" font-family="system-ui, sans-serif" font-size="12" fill="#B3C0D1" opacity="0.35">机场跨 JichangK · jichangk.homes</text>
+</svg>

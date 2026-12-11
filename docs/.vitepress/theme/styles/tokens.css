@@ -1,0 +1,49 @@
+:root {
+  /* Kinetic Bridge — Cross-Platform Network Editorial */
+  --jk-bg: #FAFAFC;
+  --jk-surface: #FFFFFF;
+  --jk-primary: #7256C7;
+  --jk-primary-hover: #5D42B0;
+  --jk-accent: #359B8C;
+  --jk-accent-hover: #297C70;
+  --jk-mint-soft: #B8E7D8;
+  --jk-violet-soft: #F0EDFA;
+  --jk-mint-bg: #E7F4F0;
+  --jk-text: #28263B;
+  --jk-text-muted: #75768A;
+  --jk-border: #DFE0EA;
+  --jk-flagship-bg: #343053;
+
+  /* Dark Network Observatory (Data & Charts) */
+  --obs-bg: #101827;
+  --obs-panel: #172235;
+  --obs-panel-2: #1E2B40;
+  --obs-border: #334155;
+  --obs-grid: #29374B;
+  --obs-text: #F1F5F9;
+  --obs-muted: #B3C0D1;
+  --obs-neutral: #8CA9D6;
+  --obs-ok: #54C6A0;
+  --obs-warn: #E7B96B;
+  --obs-fail: #F08B94;
+  --obs-unknown: #A0AABC;
+
+  /* Status tokens (independent of brand colors) */
+  --st-ok-bg: #E7F4F0;
+  --st-ok-text: #1E6B5C;
+  --st-warn-bg: #FEF6E6;
+  --st-warn-text: #8A5A10;
+  --st-fail-bg: #FDECEE;
+  --st-fail-text: #A22938;
+  --st-unknown-bg: #F1F3F8;
+  --st-unknown-text: #4F5368;
+
+  /* Typography & Layout */
+  --jk-font: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --jk-mono: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace;
+  --jk-max-width: 1340px;
+  --jk-radius: 14px;
+  --jk-radius-sm: 8px;
+  --jk-shadow: 0 4px 20px rgba(40, 38, 59, 0.05);
+  --jk-shadow-hover: 0 10px 28px rgba(114, 86, 199, 0.12);
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "vless",
+    "name": "VLESS",
+    "category": "传输协议",
+    "summary": "轻量级无状态代理协议，常与 TLS / XTLS-Reality 配合使用，需要客户端与内核版本同步支持。"
+  },
+  {
+    "id": "vmess",
+    "name": "VMess",
+    "category": "传输协议",
+    "summary": "早期 V2Ray 核心加密传输协议，依赖系统时间同步（误差通常需在 90 秒内）。"
+  },
+  {
+    "id": "trojan",
+    "name": "Trojan",
+    "category": "传输协议",
+    "summary": "基于 TLS 伪装 HTTPS 流量的代理协议，广泛兼容 Mihomo、Xray 与 sing-box。"
+  },
+  {
+    "id": "shadowsocks",
+    "name": "Shadowsocks",
+    "category": "传输协议",
+    "summary": "经典轻量级加密代理协议（含 AEAD 与 2022 现代加密套件），几乎所有主流内核均支持。"
+  },
+  {
+    "id": "hysteria2",
+    "name": "Hysteria 2",
+    "category": "QUIC 协议",
+    "summary": "基于 QUIC/UDP 的高速传输协议，对网络 UDP 策略与内核版本要求较高。"
+  },
+  {
+    "id": "anytls",
+    "name": "AnyTLS",
+    "category": "新近协议",
+    "summary": "在部分光速云 2026-08-19 实测截图中出现的协议类型，需核对客户端与内核支持状态。"
+  }
+]

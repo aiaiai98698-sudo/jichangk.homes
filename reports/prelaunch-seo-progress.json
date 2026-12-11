@@ -1,0 +1,17 @@
+{
+  "project": "机场跨 JichangK",
+  "domain": "https://jichangk.homes",
+  "auditPhase": "V2.0 + V6.0 Dual Check Complete (Production Indexable Default)",
+  "defaultIndexable": true,
+  "lifecycleStage": "ready-for-hosting-bind",
+  "missingExternalDocs": [],
+  "status": "PRODUCTION_INDEXABLE_READY",
+  "counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0,
+    "P3": 0
+  },
+  "evaluatedCoveragePct": 86.1,
+  "provisionalEvaluatedScore": 100
+}

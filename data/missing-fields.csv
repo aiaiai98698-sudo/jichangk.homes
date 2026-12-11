@@ -1,0 +1,43 @@
+entityType,entityId,entityName,missingField,handling
+brand,twilight,暮光加速,protocols,标为未知
+brand,flycat,飞猫云,protocols,标为未知
+brand,dalaoyun,大佬云,fullPriceTable,保留摘要字段不反推总价
+brand,xingdaomeng,星岛梦,protocols,标为未知
+brand,jilianyun,极连云,fullPriceTable,保留摘要字段不反推总价
+brand,jilianyun,极连云,protocols,标为未知
+brand,speedworld,速界,fullPriceTable,保留摘要字段不反推总价
+brand,invisible,隐形人,protocols,标为未知
+brand,u1s1,U1S1,protocols,标为未知
+brand,guangnianti,光年梯,fullPriceTable,保留摘要字段不反推总价
+brand,kuaili,快狸,operatingSince,标为未知
+brand,roxi,Roxi,protocols,标为未知
+brand,roxi,Roxi,operatingSince,标为未知
+brand,worryfree,无忧链接,protocols,标为未知
+brand,firefly,Firefly,operatingSince,标为未知
+brand,yuzoucloud,宇宙云,fullPriceTable,保留摘要字段不反推总价
+brand,yuzoucloud,宇宙云,operatingSince,标为未知
+brand,civetnet,灵猫网络,protocols,标为未知
+brand,sogoyun,SOGO云,operatingSince,标为未知
+brand,kexinyun,可信云,fullPriceTable,保留摘要字段不反推总价
+brand,flashleap,闪跃,protocols,标为未知
+brand,flashleap,闪跃,operatingSince,标为未知
+brand,globalcloud,全球云,operatingSince,标为未知
+brand,shandianshu,闪电鼠,fullPriceTable,保留摘要字段不反推总价
+brand,yunjiexian,云界线,fullPriceTable,保留摘要字段不反推总价
+brand,liulianyun,榴莲云,fullPriceTable,保留摘要字段不反推总价
+brand,liulianyun,榴莲云,protocols,标为未知
+brand,shenxing,神行加速,fullPriceTable,保留摘要字段不反推总价
+brand,huanqiuti,环球梯,fullPriceTable,保留摘要字段不反推总价
+brand,tiziyun,梯子云,fullPriceTable,保留摘要字段不反推总价
+brand,wavenet,浪网,protocols,标为未知
+brand,wavenet,浪网,operatingSince,标为未知
+brand,edgenova,边缘节点,protocols,标为未知
+brand,edgenova,边缘节点,operatingSince,标为未知
+plan,yifanyun-p5,一翻云-98¥·年付小包,trafficGb,置null不参与每GB计算
+plan,lingdongcloud-p5,灵动云-灵动云·至尊私人定制,trafficGb,置null不参与每GB计算
+plan,wavenet-p5,浪网-浪网 入门,trafficGb,置null不参与每GB计算
+plan,wavenet-p9,浪网-浪网 入门,trafficGb,置null不参与每GB计算
+plan,wavenet-p13,浪网-浪网 入门,trafficGb,置null不参与每GB计算
+plan,wavenet-p18,浪网-浪网 入门,trafficGb,置null不参与每GB计算
+plan,wavenet-p22,浪网-浪网 入门,trafficGb,置null不参与每GB计算
+plan,wavenet-p26,浪网-浪网 入门,trafficGb,置null不参与每GB计算

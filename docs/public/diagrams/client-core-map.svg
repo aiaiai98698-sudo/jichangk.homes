@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" fill="none" role="img" aria-label="客户端、网络内核与操作系统关系技术原理示意图">
+  <rect width="960" height="440" rx="18" fill="#101827"/>
+  <rect x="16" y="16" width="928" height="408" rx="14" fill="#172235" stroke="#334155"/>
+  <text x="36" y="52" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#F1F5F9">客户端与网络内核层级关系（技术原理示意）</text>
+  <text x="36" y="76" font-family="system-ui, sans-serif" font-size="13" fill="#B3C0D1">图形界面客户端负责配置管理与系统接入，实际代理协议解析由底层内核执行。</text>
+
+  <!-- Column 1: OS -->
+  <rect x="36" y="106" width="220" height="276" rx="12" fill="#1E2B40" stroke="#334155"/>
+  <text x="54" y="136" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#B8E7D8">1. 操作系统层</text>
+  <rect x="54" y="156" width="184" height="36" rx="8" fill="#172235" stroke="#334155"/><text x="70" y="179" font-family="system-ui, sans-serif" font-size="13" fill="#F1F5F9">Windows / macOS / Linux</text>
+  <rect x="54" y="204" width="184" height="36" rx="8" fill="#172235" stroke="#334155"/><text x="70" y="227" font-family="system-ui, sans-serif" font-size="13" fill="#F1F5F9">Android (VpnService)</text>
+  <rect x="54" y="252" width="184" height="36" rx="8" fill="#172235" stroke="#334155"/><text x="70" y="275" font-family="system-ui, sans-serif" font-size="13" fill="#F1F5F9">iOS / iPadOS (NEPacket)</text>
+  <rect x="54" y="300" width="184" height="36" rx="8" fill="#172235" stroke="#334155"/><text x="70" y="323" font-family="system-ui, sans-serif" font-size="13" fill="#F1F5F9">OpenWrt (fw3 / fw4)</text>
+
+  <!-- Column 2: GUI Clients -->
+  <rect x="320" y="106" width="280" height="276" rx="12" fill="#1E2B40" stroke="#7256C7"/>
+  <text x="338" y="136" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#B8E7D8">2. 图形客户端壳层</text>
+  <rect x="338" y="156" width="244" height="58" rx="8" fill="#172235" stroke="#334155"/>
+  <text x="352" y="180" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#F1F5F9">Clash Verge Rev / FlClash / Stash</text>
+  <text x="352" y="200" font-family="system-ui, sans-serif" font-size="12" fill="#B3C0D1">OpenClash / Nikki / Clash Party</text>
+
+  <rect x="338" y="228" width="244" height="58" rx="8" fill="#172235" stroke="#334155"/>
+  <text x="352" y="252" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#F1F5F9">v2rayN / v2rayNG / v2rayA</text>
+  <text x="352" y="272" font-family="system-ui, sans-serif" font-size="12" fill="#B3C0D1">支持多核心切换与节点明细管理</text>
+
+  <rect x="338" y="300" width="244" height="58" rx="8" fill="#172235" stroke="#334155"/>
+  <text x="352" y="324" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#F1F5F9">sing-box / Hiddify / Karing</text>
+  <text x="352" y="344" font-family="system-ui, sans-serif" font-size="12" fill="#B3C0D1">HomeProxy / Shadowrocket / Surge</text>
+
+  <!-- Column 3: Cores -->
+  <rect x="664" y="106" width="260" height="276" rx="12" fill="#1E2B40" stroke="#359B8C"/>
+  <text x="682" y="136" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#54C6A0">3. 底层代理内核</text>
+  <rect x="682" y="156" width="224" height="60" rx="8" fill="#172235" stroke="#54C6A0"/>
+  <text x="698" y="181" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#F1F5F9">Mihomo (Clash.Meta)</text>
+  <text x="698" y="201" font-family="system-ui, sans-serif" font-size="12" fill="#B3C0D1">主导 Clash YAML 生态</text>
+
+  <rect x="682" y="230" width="224" height="60" rx="8" fill="#172235" stroke="#8CA9D6"/>
+  <text x="698" y="255" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#F1F5F9">Xray-core</text>
+  <text x="698" y="275" font-family="system-ui, sans-serif" font-size="12" fill="#B3C0D1">VLESS / Reality / XTLS</text>
+
+  <rect x="682" y="304" width="224" height="60" rx="8" fill="#172235" stroke="#E7B96B"/>
+  <text x="698" y="329" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#F1F5F9">sing-box</text>
+  <text x="698" y="349" font-family="system-ui, sans-serif" font-size="12" fill="#B3C0D1">统一 JSON 配置与多协议栈</text>
+
+  <!-- Arrows -->
+  <path d="M256 244H316M600 185H678M600 257H678M600 329H678" stroke="#54C6A0" stroke-width="2" stroke-dasharray="4 4"/>
+  <text x="724" y="410" font-family="system-ui, sans-serif" font-size="12" fill="#B3C0D1" opacity="0.35">机场跨 JichangK · jichangk.homes</text>
+</svg>

@@ -1,0 +1,49 @@
+[
+  {
+    "id": "mihomo",
+    "name": "Mihomo (原 Clash.Meta)",
+    "description": "目前 Clash 系第三方客户端的主流开源内核，支持 Clash YAML 配置及 VLESS、Hysteria 2 等现代协议。",
+    "formats": [
+      "clash-yaml"
+    ],
+    "protocols": [
+      "Shadowsocks",
+      "VMess",
+      "Trojan",
+      "VLESS",
+      "Hysteria 2"
+    ]
+  },
+  {
+    "id": "xray",
+    "name": "Xray-core",
+    "description": "V2Ray 衍生核心，广泛用于 v2rayN、v2rayNG 等客户端，主打 VLESS、Reality、XTLS 等传输特性。",
+    "formats": [
+      "node-uri",
+      "xray-json"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks"
+    ]
+  },
+  {
+    "id": "sing-box",
+    "name": "sing-box",
+    "description": "统一通用代理平台内核，采用结构化 JSON 配置，被 sing-box 官方客户端、Hiddify、Karing、HomeProxy 等采用。",
+    "formats": [
+      "sing-box-json",
+      "node-uri"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2",
+      "AnyTLS"
+    ]
+  }
+]

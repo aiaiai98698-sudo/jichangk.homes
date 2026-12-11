@@ -1,0 +1,86 @@
+[
+  {
+    "sourceId": "src-v22-brands",
+    "filename": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "version": "V2.2 (2026-12-09)",
+    "role": "34家品牌、231条价格行、推广链接、关键词与问答母库",
+    "access": "internal_read_only"
+  },
+  {
+    "sourceId": "src-gsy-vendor",
+    "filename": "主推光速云品牌信息.txt",
+    "version": "2026-12-10",
+    "role": "光速云主推优惠码 AMM、套餐详情、地区节点与线路资料",
+    "access": "internal_read_only"
+  },
+  {
+    "sourceId": "src-clients-v20",
+    "filename": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+    "version": "V2.0 (2026-12-09)",
+    "role": "28份跨平台客户端档案、336组候选词、84条问答",
+    "access": "internal_read_only"
+  },
+  {
+    "sourceId": "src-ai-v10",
+    "filename": "通用AI工具大全与SEO_GEO_AEO知识库_V1.0.txt",
+    "version": "V1.0 (2026-12-09)",
+    "role": "45份AI工具档案、540组候选词、135条问答",
+    "access": "internal_read_only"
+  },
+  {
+    "sourceId": "src-res-v10",
+    "filename": "通用免费资源分享大全与SEO_GEO_AEO知识库_V1.0.txt",
+    "version": "V1.0 (2026-12-09)",
+    "role": "48份免费资源档案、576组候选词、144条问答",
+    "access": "internal_read_only"
+  },
+  {
+    "sourceId": "src-matrix-v20",
+    "filename": "内容矩阵.txt",
+    "version": "V2.0",
+    "role": "S/A/B/C 分级与九大全站内容矩阵规划",
+    "access": "internal_read_only"
+  },
+  {
+    "sourceId": "src-charts-v20",
+    "filename": "机场品牌图表样式.txt",
+    "version": "V2.0",
+    "role": "Dark Network Observatory 与十二类专业图表规范",
+    "access": "internal_read_only"
+  },
+  {
+    "sourceId": "src-fusion-v21",
+    "filename": "七份知识资料融合补充指令.txt",
+    "version": "V21.0 (被V27.0统领)",
+    "role": "资料融合补充说明",
+    "access": "internal_read_only"
+  },
+  {
+    "sourceId": "src-speedtest-v2",
+    "filename": "speedtest-manifest.json + 19张测速/解锁图",
+    "version": "2026-08-12 V2 + 2026-07补充",
+    "role": "16张 2026-08-11 测速截图 + 3张 2026-07 补充截图",
+    "access": "public_evidence_review_required"
+  },
+  {
+    "sourceId": "src-gsy-unlock-0819",
+    "filename": "光速云 2026-08-19 5张测试解锁图",
+    "version": "2026-08-19",
+    "role": "三网 Shadowsocks 测速解锁 + VLESS/AnyTLS 测试截图",
+    "access": "public_evidence_review_required"
+  },
+  {
+    "sourceId": "missing-seo-v60",
+    "filename": "上线前搜索引擎_SEO_GEO_AEO_基础设施初始化_V6.0.txt",
+    "version": "缺失",
+    "role": "已记录缺失，按 V27.0 第 28–29 节落地实施",
+    "access": "missing"
+  },
+  {
+    "sourceId": "missing-audit-v20",
+    "filename": "高级预防性_SEO_GEO_AEO_全站审计_V2.0.txt",
+    "version": "缺失",
+    "role": "已记录缺失，按 V27.0 第 30–31 节落地审计",
+    "access": "missing"
+  }
+]

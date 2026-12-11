@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" fill="none" role="img" aria-label="AI 工具与流媒体可用性五重边界技术示意图">
+  <rect width="960" height="360" rx="18" fill="#101827"/>
+  <rect x="16" y="16" width="928" height="328" rx="14" fill="#172235" stroke="#334155"/>
+  <text x="36" y="50" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#F1F5F9">AI 工具与流媒体实际可用性的五重独立门槛（技术概念示意）</text>
+  <text x="36" y="74" font-family="system-ui, sans-serif" font-size="13" fill="#B3C0D1">仅具备网络连通或节点解锁宣传，绝不等于满足平台地区政策、IP 风控、账号资格及独立会员/API 计费要求。</text>
+
+  <g font-family="system-ui, sans-serif">
+    <rect x="36" y="106" width="160" height="156" rx="12" fill="#1E2B40" stroke="#7256C7"/>
+    <text x="50" y="138" font-size="13" font-weight="700" fill="#B8E7D8">1. 客户端与链路</text>
+    <text x="50" y="164" font-size="12" fill="#F1F5F9">Web 走系统代理</text>
+    <text x="50" y="186" font-size="12" fill="#E7B96B">IDE / CLI 常需 TUN</text>
+    <text x="50" y="208" font-size="12" fill="#B3C0D1">或终端环境变量</text>
+
+    <rect x="219" y="106" width="160" height="156" rx="12" fill="#1E2B40" stroke="#359B8C"/>
+    <text x="233" y="138" font-size="13" font-weight="700" fill="#54C6A0">2. 出口地区合规</text>
+    <text x="233" y="164" font-size="12" fill="#F1F5F9">须属官方支持区</text>
+    <text x="233" y="186" font-size="12" fill="#F08B94">例如 08-19 快照中</text>
+    <text x="233" y="208" font-size="12" fill="#F08B94">HK 对 Gemini 多失败</text>
+
+    <rect x="402" y="106" width="160" height="156" rx="12" fill="#1E2B40" stroke="#E7B96B"/>
+    <text x="416" y="138" font-size="13" font-weight="700" fill="#E7B96B">3. 出口 IP 声誉</text>
+    <text x="416" y="164" font-size="12" fill="#F1F5F9">机房共享 IP 高复用</text>
+    <text x="416" y="186" font-size="12" fill="#B3C0D1">易触发验证码风控</text>
+    <text x="416" y="208" font-size="12" fill="#B3C0D1">或送中(CN) 判定</text>
+
+    <rect x="585" y="106" width="160" height="156" rx="12" fill="#1E2B40" stroke="#8CA9D6"/>
+    <text x="599" y="138" font-size="13" font-weight="700" fill="#8CA9D6">4. 账号与组织政策</text>
+    <text x="599" y="164" font-size="12" fill="#F1F5F9">注册归属与年龄</text>
+    <text x="599" y="186" font-size="12" fill="#B3C0D1">企业/教育策略隔离</text>
+    <text x="599" y="208" font-size="12" fill="#F08B94">严禁违规绕过限制</text>
+
+    <rect x="768" y="106" width="156" height="156" rx="12" fill="#1E2B40" stroke="#7256C7"/>
+    <text x="782" y="138" font-size="13" font-weight="700" fill="#B8E7D8">5. 订阅 vs API</text>
+    <text x="782" y="164" font-size="12" fill="#F1F5F9">ChatGPT Plus 不含</text>
+    <text x="782" y="186" font-size="12" fill="#F1F5F9">OpenAI API 余额</text>
+    <text x="782" y="208" font-size="12" fill="#B3C0D1">须分别核对账单</text>
+  </g>
+  <path d="M196 184H219M379 184H402M562 184H585M745 184H768" stroke="#54C6A0" stroke-width="2.2"/>
+  <text x="36" y="302" font-family="system-ui, sans-serif" font-size="12" fill="#B3C0D1">提示：本地大模型（Ollama / LM Studio）运行于本机 GPU/内存，日常推理不依赖跨境代理，仅下载模型权重时涉及网络。</text>
+  <text x="724" y="328" font-family="system-ui, sans-serif" font-size="12" fill="#B3C0D1" opacity="0.35">机场跨 JichangK · jichangk.homes</text>
+</svg>

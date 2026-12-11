@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 44 44" fill="none" role="img" aria-label="机场跨 JichangK 标志">
+  <defs>
+    <linearGradient id="jk-grad" x1="4" y1="4" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7256C7"/>
+      <stop offset="100%" stop-color="#359B8C"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="40" height="40" rx="11" fill="url(#jk-grad)"/>
+  <path d="M14 12V32" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M29 12L17.5 22L29 32" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M14 22C18.5 17 24.5 17 29 22" stroke="#B8E7D8" stroke-width="2" stroke-linecap="round" stroke-dasharray="2.5 2.5"/>
+  <circle cx="14" cy="12" r="2.4" fill="#B8E7D8"/>
+  <circle cx="29" cy="12" r="2.4" fill="#B8E7D8"/>
+  <circle cx="29" cy="32" r="2.4" fill="#B8E7D8"/>
+</svg>
